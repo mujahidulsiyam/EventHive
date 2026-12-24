@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { nonEmptyString,positiveInt, } from "../../../utils/validation";
+import { nonEmptyString,positiveInt, } from "../../utils/validation";
 
 export const createEventSchema = z.object({
   title: nonEmptyString,

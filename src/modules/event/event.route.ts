@@ -1,9 +1,9 @@
 import { Router } from "express";
 
-import { authenticate,authorize } from "../../../middleware/auth.middleware.js";
+import { authenticate,authorize } from "../../middleware/auth.middleware.js";
 
-import { validate } from "../../../middleware/validate.middleware.js";
-import { idParams } from "../../../utils/validation.js";
+import { validate } from "../../middleware/validate.middleware.js";
+import { idParams } from "../../utils/validation.js";
 import {
   createEventSchema,
   updateEventSchema,

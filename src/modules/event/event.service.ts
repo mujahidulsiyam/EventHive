@@ -1,6 +1,6 @@
-import { AppError } from "../../../utils/AppError.js";
-import { withTransaction } from "../../../utils/transaction.js";
-import type { AuthPayload } from "../auth.interface.js";
+import { AppError } from "../../utils/AppError.js";
+import { withTransaction } from "../../utils/transaction.js";
+import type { AuthPayload } from "../auth/auth.interface.js";
 import type { EventRecord } from "./event.interface.js";
 import type {
   CreateEventInput,

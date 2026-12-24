@@ -1,8 +1,8 @@
-import { AppError } from "../../../../utils/AppError.js";
-import { withTransaction } from "../../../../utils/transaction.js";
-import type { AuthPayload } from "../../auth.interface.js";
+import { AppError } from "../../utils/AppError.js";
+import { withTransaction } from "../../utils/transaction.js";
+import type { AuthPayload } from "../auth/auth.interface.js";
 import type { BookTicketsInput } from "./booking.validation.js";
-import { lockEvent,adjustSeats } from "../event.repository.js";
+import { lockEvent,adjustSeats } from "../event/event.repository.js";
 
 import * as repository from "./booking.repository.js";
 

@@ -1,6 +1,6 @@
 import type { RequestHandler } from "express";
-import { sendResponse } from "../../../utils/sendResponse.js";
-import { getAuthUser } from "../../../middleware/auth.middleware.js";
+import { sendResponse } from "../../utils/sendResponse.js";
+import { getAuthUser } from "../../middleware/auth.middleware.js";
 import type {
   CreateEventInput,
   UpdateEventInput,

@@ -1,7 +1,7 @@
 import { Router } from "express";
-import { authenticate } from "../../../../middleware/auth.middleware.js";
-import { validate } from "../../../../middleware/validate.middleware.js";
-import { idParams } from "../../../../utils/validation.js";
+import { authenticate } from "../../middleware/auth.middleware.js";
+import { validate } from "../../middleware/validate.middleware.js";
+import { idParams } from "../../utils/validation.js";
 import { bookTicketsSchema } from "./booking.validation.js";
 import * as controller from "./booking.controller.js";
 

@@ -1,6 +1,6 @@
 import { z } from "zod";
 
-import { positiveInt } from "../../../../utils/validation";
+import { positiveInt } from "../../utils/validation";
 
 export const bookTicketsSchema = z.object({
   event_id: positiveInt,
