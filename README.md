@@ -4,9 +4,9 @@ EventHive is a RESTful backend API for managing events, ticket bookings, user au
 
 ## Project Links
 
-- **Live API:** [Deployment URL]
+- **Live API:** https://eventhive-one-chi.vercel.app
 - **GitHub:** https://github.com/mujahidulsiyam/EventHive.git
-- **Interview Video:** [Video URL]
+- **Interview Video:** https://drive.google.com/file/d/1eKrxZ2iS1U8CSWEVgz39hIMvCk5_Xyl-/view?usp=sharing
 
 ## Technology Stack
 
