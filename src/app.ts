@@ -1,4 +1,4 @@
-import express from "express";
+import express, { type Application } from "express";
 
 import authRouter from "./modules/auth/auth.route.js";
 import eventRouter from "../src/modules/event/event.route.js";
@@ -23,3 +23,4 @@ app.use(notFound);
 
 // Global error handler
 app.use(errorHandler);
+
